@@ -1,0 +1,367 @@
+:root {
+    --dark-green: #0B3D20;
+    --forest-green: #145A32;
+    --emerald-green: #2ECC71;
+    --light-green: #E8F8F0;
+    --text-dark: #222222;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8fffa;
+    color:var(--text-dark);
+    line-height:1.6;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:var(--dark-green);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 5%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-container img{
+    width:85px;
+    height:85px;
+    object-fit:contain;
+    background:white;
+    padding:5px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.logo-container h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:var(--emerald-green);
+}
+
+/* HERO */
+
+header{
+
+    background:
+    linear-gradient(
+        rgba(11,61,32,0.85),
+        rgba(20,90,50,0.85)
+    ),
+    url("images/IMG_5253.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    min-height:90vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero{
+    max-width:900px;
+    padding:20px;
+}
+
+.hero-logo{
+    width:250px;
+    height:250px;
+    object-fit:contain;
+    background:white;
+    padding:12px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.25);
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-top:15px;
+}
+
+/* BUTTONS */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:var(--emerald-green);
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:var(--forest-green);
+}
+
+/* SECTIONS */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:var(--forest-green);
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+/* PRICING */
+
+.pricing-highlight{
+    background:var(--forest-green);
+}
+
+.pricing-banner{
+    background:white;
+    max-width:900px;
+    margin:auto;
+    padding:50px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.pricing-banner h2{
+    color:var(--forest-green);
+    font-size:3rem;
+}
+
+.membership-price{
+    font-size:2rem;
+    margin:20px 0;
+}
+
+.membership-price span{
+    color:var(--emerald-green);
+    font-weight:bold;
+    font-size:3rem;
+}
+
+/* INSTRUCTORS */
+
+.instructor-card{
+    display:flex;
+    gap:20px;
+    background:var(--light-green);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+    align-items:flex-start;
+}
+
+.instructor-photo{
+    width:120px;
+    height:150px;
+    object-fit:cover;
+    border-radius:12px;
+    border:3px solid var(--emerald-green);
+    flex-shrink:0;
+}
+
+.instructor-text{
+    flex:1;
+    text-align:left;
+}
+
+.instructor-text h3{
+    color:var(--forest-green);
+    margin-bottom:10px;
+}
+
+/* CARDS */
+
+.card{
+    background:var(--light-green);
+    padding:25px;
+    border-radius:10px;
+    border-left:6px solid var(--emerald-green);
+    margin-bottom:20px;
+}
+
+.progression-note{
+    background:var(--light-green);
+    padding:25px;
+    border-radius:10px;
+    border-left:6px solid var(--emerald-green);
+    margin-top:20px;
+}
+
+/* GALLERY */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.gallery-item{
+    background:var(--light-green);
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 3px 12px rgba(0,0,0,0.1);
+}
+
+.gallery-item img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.gallery-item p{
+    padding:15px;
+}
+
+/* FAQ */
+
+.faq-item{
+    background:var(--light-green);
+    padding:20px;
+    margin-bottom:20px;
+    border-left:5px solid var(--emerald-green);
+    border-radius:10px;
+}
+
+.faq-item h3{
+    color:var(--forest-green);
+    margin-bottom:10px;
+}
+
+/* TENETS */
+
+#values ul{
+    list-style:none;
+    max-width:600px;
+    margin:auto;
+}
+
+#values li{
+    background:var(--light-green);
+    margin:10px 0;
+    padding:18px;
+    text-align:center;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+/* SOCIALS */
+
+#socials{
+    text-align:center;
+}
+
+#socials p{
+    margin:10px 0;
+    font-size:1.1rem;
+}
+
+/* CONTACT */
+
+#contact{
+    background:var(--light-green);
+    text-align:center;
+}
+
+#contact p{
+    margin:10px 0;
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--dark-green);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.3rem;
+    }
+
+    .hero-logo{
+        width:180px;
+        height:180px;
+    }
+
+    .instructor-card{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .instructor-photo{
+        width:110px;
+        height:140px;
+    }
+
+    section{
+        padding:60px 5%;
+    }
+
+    .pricing-banner h2{
+        font-size:2rem;
+    }
+
+    .membership-price span{
+        font-size:2rem;
+    }
+}
+  
